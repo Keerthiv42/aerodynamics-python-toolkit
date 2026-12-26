@@ -10,6 +10,3 @@ Python scripts for basic aerodynamics analysis, airfoil polar post-processing, a
 
 ## Tools
 - Python, NumPy, Pandas, Matplotlib
-inverted-$C_p$
-inverted-y Cp
-inverted-y Cp
