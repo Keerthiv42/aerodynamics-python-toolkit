@@ -8,3 +8,9 @@ Python scripts for basic aerodynamics analysis, airfoil polar post-processing, a
 
 ## Tools
 - Python, NumPy, Pandas, Matplotlib
+## Sample Results — NACA 2412 vs. NASA SC(2) (Re = 500,000, M = 0.00)
+
+[naca2412_vs_sc20714.png]
+
+- **NACA 2412:** Max `L/D = 89.60` at `5.5°` (`CL = 0.8503`, `CD = 0.00949`)
+- **NASA SC(2):** Max `L/D = 63.94` at `0.5°`
